@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+.swiftpm/
+.vscode/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+*.log
+__pycache__/
+# Never commit Logitech's files
+*.exe
+*.msi
+extracted/
